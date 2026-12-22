@@ -3,7 +3,7 @@ import java.util.Scanner;
 
 
 
-    static class CircularQueue<T> {
+     class CircularQueue<T> {
 
         private T[] queue;
         private int capacity;
